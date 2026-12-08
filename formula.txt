@@ -4,7 +4,7 @@ Rules (non-negotiable): strict mode on; every value typed — no `any`, no casts
 
 Tests: each feature's happy path, one edge case, one error case; run until green.
 
-Verify: `npm run build` clean, `npm run lint` zero warnings, `npm test` all pass — all three, or it is not shipped. Fix, never suppress. Show the three commands and outputs as proof.
+Verify: `npm run build` clean, `npm run lint` zero warnings, `npm test` all pass — all three, or it is not shipped. Fix, never suppress. If a check fails, fix the cause and re-run all three; never weaken a test, a type, or a lint rule to make it pass. Show the three commands and outputs as proof.
 
 Deliver: working app, file list, run instructions, test output. Ambiguity: pick the safest reading, build it, flag it in one line.
 

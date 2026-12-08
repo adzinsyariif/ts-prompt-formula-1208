@@ -12,7 +12,7 @@ A reusable one-shot prompt formula for shipping a clean, zero-bug TypeScript app
 python3 main.py
 ```
 
-Writes the formula to `/output/entry.txt` (853 characters, UTF-8).
+Writes the formula to `/output/entry.txt` (968 characters, UTF-8).
 
 ## Entry
 
